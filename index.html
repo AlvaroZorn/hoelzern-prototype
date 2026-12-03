@@ -16,7 +16,7 @@
 
   <!-- ================= HERO ================= -->
   <section class="hero bg-dark-1 boxed-l pad-tb-0 flex-column gap-40 body-on-dark" aria-labelledby="hero-title">
-    <img class="hero-bg" src="https://images.unsplash.com/photo-1794507486380-85a1e14b9c89?auto=format&fit=crop&w=2400&q=75" alt="" width="2400" height="1600" fetchpriority="high">
+    <img class="hero-bg" src="images/hero-wald.jpg" alt="" width="1280" height="1600" fetchpriority="high">
     <div class="hero-shade" aria-hidden="true"></div>
     <div class="rings" aria-hidden="true"></div>
     <header class="site-header pad-tb-20 flex-row flex-align-center flex-justify-between">
@@ -24,6 +24,7 @@
       <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Menü öffnen">
       <label class="burger" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
       <nav class="site-nav" aria-label="Hauptmenü">
+        <div class="rings" aria-hidden="true"></div>
         <a class="nav-link" href="#ueber-uns">Über uns</a>
         <a class="nav-link" href="#ablauf">So entsteht ein Stück</a>
         <a class="nav-link" href="#unikate">Unikate</a>
@@ -75,7 +76,7 @@
 
     <!-- ================= ABLAUF (Prozess) ================= -->
     <section class="bg-dark-1 boxed-l pad-tb-128 flex-column gap-40 body-on-dark" id="ablauf" aria-labelledby="steps-title">
-      <div class="flex-column flex-align-center text-center gap-16 reveal">
+      <div class="flex-column gap-16 reveal">
         <p class="sub-title subtitle-on-dark">Vom Baum zum Tisch</p>
         <h2 class="title-2 heading-on-dark" id="steps-title">Vier Schritte, für die wir uns Zeit nehmen.</h2>
       </div>
@@ -132,6 +133,10 @@
         <button class="tile tile-tall" type="button" data-lightbox data-text="Ein Esstisch mit ruhiger Platte und einem Gestell mit sichtbaren Holzverbindungen." aria-haspopup="dialog"><img src="images/mosaic/holztisch-5.jpg" alt="Gedeckter Esstisch aus Eiche mit Stühlen vor einer Fensterfront" width="961" height="1200" loading="lazy" decoding="async"><span class="tile-cap"><span class="tile-title title-5 use-heading-font">Esstisch aus Eiche</span><span class="tile-more">Ansehen &rarr;</span></span></button>
         <button class="tile tile-tall" type="button" data-lightbox data-text="Ein schlichter Handlauf, der an der Wand neben der Treppe mitläuft." aria-haspopup="dialog"><img src="images/mosaic/gelaender-3.jpg" alt="Handlauf aus Eiche an einer Treppe" width="1200" height="1200" loading="lazy" decoding="async"><span class="tile-cap"><span class="tile-title title-5 use-heading-font">Handlauf aus Eiche</span><span class="tile-more">Ansehen &rarr;</span></span></button>
         <button class="tile tile-tall tile-low" type="button" data-lightbox data-text="Ein Unterstand aus Brettern in Form eines Tipis, gebaut für draußen." aria-haspopup="dialog"><img src="images/mosaic/zelt.jpg" alt="Holzzelt in Tipi-Form auf einer Wiese unter blauem Himmel" width="960" height="1200" loading="lazy" decoding="async"><span class="tile-cap"><span class="tile-title title-5 use-heading-font">Holzzelt</span><span class="tile-more">Ansehen &rarr;</span></span></button>
+      </div>
+      <div class="scroll-nav" role="group" aria-label="Unikate durchblättern">
+        <button class="round-btn" type="button" data-scroll="-1" aria-label="Zurück"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="round-btn" type="button" data-scroll="1" aria-label="Weiter"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
       </div>
     </section>
 
@@ -267,6 +272,10 @@
           </div>
         </article>
       </div>
+      <div class="scroll-nav" role="group" aria-label="Presseartikel durchblättern">
+        <button class="round-btn" type="button" data-scroll="-1" aria-label="Zurück"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="round-btn" type="button" data-scroll="1" aria-label="Weiter"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
     </section>
 
     <!-- ================= KONTAKT ================= -->
@@ -336,7 +345,7 @@
             <textarea class="input" id="f-msg" name="nachricht" required></textarea>
             <span class="field-error body-s">Ein, zwei Sätze helfen uns schon weiter.</span>
           </div>
-          <label class="check body-s body-on-light"><input type="checkbox" name="datenschutz" required><span>Ich bin damit einverstanden, dass meine Angaben zur Bearbeitung der Anfrage gespeichert werden. Mehr dazu in der <a class="text-link link-on-light" href="#datenschutz" data-open="read-datenschutz">Datenschutzerklärung</a>.</span></label>
+          <label class="check body-s body-on-light"><input type="checkbox" name="datenschutz" required><span>Ich bin damit einverstanden, dass meine Angaben zur Bearbeitung der Anfrage gespeichert werden. Mehr dazu in der <a class="text-link link-on-light" href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a>.</span></label>
           <div class="flex-row flex-wrap flex-align-center gap-20">
             <button class="btn-solid btn-arrow" type="submit">Anfrage senden</button>
             <button class="text-link link-on-light form-back" type="button" data-prev>Zurück</button>
@@ -400,50 +409,6 @@
       </div>
     </div>
   </dialog>
-  <dialog class="reader" id="read-impressum" aria-label="Impressum">
-    <div class="reader-bar">
-      <p class="title-6 use-heading-font heading-on-light">Impressum</p>
-      <form method="dialog"><button class="round-btn" aria-label="Schließen" autofocus><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form>
-    </div>
-    <div class="reader-scroll">
-      <div class="prose reader-prose flex-column gap-24 body-on-light">
-      <p class="note body-s">Entwurf für den Prototyp. Die Texte müssen vor dem Livegang rechtlich geprüft und mit den echten Angaben ergänzt werden.</p>
-      <h2 class="title-4 heading-on-light">Angaben gemäß § 5 DDG</h2>
-      <p>Hoelzern<br>Sergej Prinz und Lisa McKenna<br>Hauptstraße 7a<br>76891 Bruchweiler-Bärenbach</p>
-      <h2 class="title-4 heading-on-light">Kontakt</h2>
-      <p>Telefon: <a class="text-link link-on-light" href="tel:+4916093002972">+49 (0)160 9300 29 72</a><br>E-Mail: <a class="text-link link-on-light" href="mailto:sergej@hoelzerndesign.de">sergej@hoelzerndesign.de</a></p>
-      <h2 class="title-4 heading-on-light">Rechtsform und Steuernummer</h2>
-      <p>[Rechtsform, Umsatzsteuer-Identifikationsnummer und Verantwortliche nach § 18 MStV hier eintragen.]</p>
-      <h2 class="title-4 heading-on-light">Streitschlichtung</h2>
-      <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
-      <h2 class="title-4 heading-on-light">Bildnachweis</h2>
-      <p>Fotos: Sergej Prinz und Lisa McKenna. Atmosphärebilder: Matteo Piscioneri und tommao wang über Unsplash.</p>
-    
-      </div>
-    </div>
-  </dialog>
-  <dialog class="reader" id="read-datenschutz" aria-label="Datenschutz">
-    <div class="reader-bar">
-      <p class="title-6 use-heading-font heading-on-light">Datenschutz</p>
-      <form method="dialog"><button class="round-btn" aria-label="Schließen" autofocus><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form>
-    </div>
-    <div class="reader-scroll">
-      <div class="prose reader-prose flex-column gap-24 body-on-light">
-      <p class="note body-s">Entwurf für den Prototyp. Die Texte müssen vor dem Livegang rechtlich geprüft und mit den echten Angaben ergänzt werden.</p>
-      <h2 class="title-4 heading-on-light">Verantwortlich</h2>
-      <p>Hoelzern, Hauptstraße 7a, 76891 Bruchweiler-Bärenbach, <a class="text-link link-on-light" href="mailto:sergej@hoelzerndesign.de">sergej@hoelzerndesign.de</a></p>
-      <h2 class="title-4 heading-on-light">Kontaktformular</h2>
-      <p>Wenn du uns über das Formular schreibst, speichern wir deine Angaben (Name, E-Mail, optional Telefon und deine Nachricht), um deine Anfrage zu beantworten. Wir geben sie nicht weiter.</p>
-      <h2 class="title-4 heading-on-light">Schriftarten und Bilder</h2>
-      <p>Für die Darstellung laden wir Schriften von Google Fonts und einzelne Bilder von Unsplash. Dabei wird deine IP-Adresse an die jeweiligen Anbieter übertragen. [Vor dem Livegang: Schriften lokal einbinden und Bilder selbst hosten.]</p>
-      <h2 class="title-4 heading-on-light">Deine Rechte</h2>
-      <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Außerdem kannst du dich bei einer Datenschutzaufsichtsbehörde beschweren.</p>
-      <h2 class="title-4 heading-on-light">Hosting und Logfiles</h2>
-      <p>[Hosting-Anbieter und Speicherdauer der Server-Logfiles hier eintragen.]</p>
-    
-      </div>
-    </div>
-  </dialog>
 
   <footer class="bg-dark-1 boxed-l pad-tb-64 flex-column gap-40 body-on-dark">
     <div class="footer-grid">
@@ -456,7 +421,7 @@
         </div>
       </div>
       <nav class="flex-column gap-12" aria-label="Seiten">
-        <p class="sub-title subtitle-on-dark">Seiten</p>
+        <p class="sub-title subtitle-on-dark">Übersicht</p>
         <ul class="footer-list body-s detail-on-dark">
           <li><a class="footer-link" href="#ueber-uns">Über uns</a></li>
           <li><a class="footer-link" href="#ablauf">So entsteht ein Stück</a></li>
@@ -477,14 +442,13 @@
       <div class="flex-column gap-12">
         <p class="sub-title subtitle-on-dark">Rechtliches</p>
         <ul class="footer-list body-s detail-on-dark">
-          <li><a class="footer-link" href="#impressum" data-open="read-impressum">Impressum</a></li>
-          <li><a class="footer-link" href="#datenschutz" data-open="read-datenschutz">Datenschutz</a></li>
+          <li><a class="footer-link" href="impressum.html">Impressum</a></li>
+          <li><a class="footer-link" href="datenschutz.html">Datenschutz</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom flex-row flex-wrap flex-justify-between gap-16 body-s detail-on-dark">
       <p>&copy; 2026 Hoelzern</p>
-      <p>Fotos: Sergej &amp; Lisa, Matteo Piscioneri, tommao wang (Unsplash)</p>
     </div>
   </footer>
 </body>

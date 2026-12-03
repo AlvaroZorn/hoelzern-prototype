@@ -42,6 +42,9 @@
   document.querySelectorAll('.site-nav a').forEach(function (a) {
     a.addEventListener('click', function () { if (toggle) toggle.checked = false; });
   });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && toggle && toggle.checked) { toggle.checked = false; toggle.focus(); }
+  });
 
   // Process timeline: fill line and dot follow the scroll, steps light up when reached
   var proc = document.querySelector('[data-process]');
@@ -98,6 +101,30 @@
     if (pNarrow.addEventListener) pNarrow.addEventListener('change', pRelayout);
     pRelayout();
   }
+
+  // Buttons for the horizontal scrollers
+  document.querySelectorAll('.scroll-nav').forEach(function (nav) {
+    var sc = nav.previousElementSibling;
+    if (!sc) return;
+    var btns = nav.querySelectorAll('[data-scroll]');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    function state() {
+      var max = sc.scrollWidth - sc.clientWidth - 2;
+      btns[0].disabled = sc.scrollLeft <= 2;
+      btns[1].disabled = sc.scrollLeft >= max;
+    }
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var first = sc.children[0];
+        var gap = parseFloat(getComputedStyle(sc).columnGap) || 0;
+        var step = first.getBoundingClientRect().width + gap;
+        sc.scrollBy({ left: step * Number(b.getAttribute('data-scroll')), behavior: reduce.matches ? 'auto' : 'smooth' });
+      });
+    });
+    sc.addEventListener('scroll', state, { passive: true });
+    window.addEventListener('resize', state);
+    state();
+  });
 
   // Two step form
   var form = document.querySelector('form[data-steps]');
